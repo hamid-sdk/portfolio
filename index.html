@@ -1,52 +1,84 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sommaire avec Menu Déroulant</title>
+    <title>Portfolio - Hamid ADENLE</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <nav class="menu">
-        <ul>
-            <li><a href="#accueil">Accueil</a></li>
-            <li><a href="#services">Services</a></li>
-            <li class="dropdown">
-                <a href="#projets" class="dropbtn">Projets</a>
-                <ul class="dropdown-content">
-                    <li><a href="#projet1">Projet 1</a></li>
-                    <li><a href="#projet2">Projet 2</a></li>
-                    <li><a href="#projet3">Projet 3</a></li>
-                </ul>
-            </li>
-            <li><a href="#contact">Contact</a></li>
-            <li><a href="#about">À propos</a></li>
-        </ul>
-    </nav>
+    <header>
+        <h1>Hamid ADENLE</h1>
+        <p>Étudiant en L3 MIAGE - Systèmes d'Information</p>
+        <nav class="menu">
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#travaux">Travaux</a></li>
+                <li><a href="#notes">Notes de cours</a></li>
+                <li><a href="#systeme">Documents SI</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#projet">Projet final</a></li>
+                <li><a href="#diaporama">Soutenance</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <section id="accueil">
-        <h1>Accueil</h1>
-        <p>Bienvenue sur notre site.</p>
-    </section>
+    <main>
+        <section id="accueil">
+            <h2>Accueil</h2>
+            <p>Bienvenue sur mon portfolio numérique. Ce site regroupe mes travaux, projets et ressources dans le cadre
+                du module <b>Introduction aux Systèmes d'Information</b> du Semestre 5 Parcours MIAGE.</p>
+        </section>
 
-    <section id="services">
-        <h1>Services</h1>
-        <p>Nos services incluent...</p>
-    </section>
+        <section id="travaux">
+            <h2>Travaux réalisés</h2>
+            <p>Cette section contient mes différents dossiers réalisés pendant le module.</p>
+            <a href="travaux.html" class="btn">Voir mes travaux</a>
+        </section>
 
-    <section id="projets">
-        <h1>Projets</h1>
-        <p>Découvrez nos projets.</p>
-    </section>
+        <section id="notes">
+            <h2>Notes de cours</h2>
+            <p>Mes notes personnelles et supports de cours sont disponibles ici.</p>
+            <a href="notes.html" class="btn">Voir mes notes</a>
+        </section>
 
-    <section id="contact">
-        <h1>Contact</h1>
-        <p>Contactez-nous via...</p>
-    </section>
+        <section id="systeme">
+            <h2>Documents du Système d'Information</h2>
+            <p>Cette rubrique regroupe les documents produits dans le cadre de l'étude d'un système d'information.</p>
+            <a href="systeme_information.html" class="btn">Accéder aux documents</a>
+        </section>
 
-    <section id="about">
-        <h1>À propos</h1>
-        <p>Notre entreprise...</p>
-    </section>
+        <section id="certifications">
+            <h2>Certifications</h2>
+            <p>Voici mes attestations et certifications obtenues durant le module.</p>
+            <a href="certifications.html" class="btn">Voir mes certifications</a>
+        </section>
+
+        <section id="projet">
+            <h2>Projet final</h2>
+            <p>Présentation du projet final intégrant les compétences acquises.</p>
+            <a href="projet_final.html" class="btn">Découvrir le projet</a>
+        </section>
+
+        <section id="diaporama">
+            <h2>Diaporama de soutenance</h2>
+            <p>Retrouvez ici le diaporama utilisé lors de la soutenance du projet.</p>
+            <a href="diaporama.html" class="btn">Voir le diaporama</a>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Pour toute question, vous pouvez me contacter à <b>45002192@parisnanterre.fr</b>.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Hamid ADENLE — Portfolio L3 MIAGE / Module Introduction aux Systèmes d'Information</p>
+        <p>Hébergé sur GitHub Pages</p>
+    </footer>
 </body>
+
 </html>
